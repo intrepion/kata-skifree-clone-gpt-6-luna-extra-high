@@ -26,3 +26,7 @@ On touch screens, use the on-screen left, jump, and right buttons. The best dist
 ## Arcade metadata
 
 See [docs/arcade-metadata.md](docs/arcade-metadata.md) for the game-owned manifest and screenshot provenance.
+
+## TypeScript source
+
+Run `npm ci`, `npm run typecheck` and `npm run build` before committing `game.ts` and its emitted `game.js`. Pages continues to serve `game.js` directly.
